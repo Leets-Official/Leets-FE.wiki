@@ -1,6 +1,6 @@
 # Leets
 
-# [동아리를 만든 이유]()
+# [동아리를 만든 이유](https://github.com/Collection50/LEETS/wiki/Why-Leets)
 
 # Stack
 
