@@ -12,7 +12,7 @@
 
 # Convention & Rules
 
-- [Commit]()
-- [Issue]()
-- [PR]()
-- [Branch]()
+- [Commit](https://github.com/Collection50/LEETS/wiki/Commit)
+- [Issue](https://github.com/Collection50/LEETS/wiki/Issue)
+- [PR](https://github.com/Collection50/LEETS/wiki/PR)
+- [Branch](https://github.com/Collection50/LEETS/wiki/Branch)
