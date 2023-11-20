@@ -4,11 +4,10 @@
 
 # Stack
 
-- [React](https://beta.reactjs.org/)
-- [Emotion](https://emotion.sh/docs/introduction) 
-- [Redux Toolkit](https://redux-toolkit.js.org/) 
-- [Firebase](https://firebase.google.com/?hl=ko) 
-- [Cloudflare](https://www.cloudflare.com/ko-kr/)
+- [NextJs](https://nextjs.org/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [styled-components](https://styled-components.com/) 
+- [Redux Toolkit](https://redux-toolkit.js.org/)
 
 # Convention & Rules
 
